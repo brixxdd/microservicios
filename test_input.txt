@@ -1,0 +1,10 @@
+1 sudo dnf remove docker \
+    2                   docker-client \
+    3                   docker-client-latest \
+    4                   docker-common \
+    5                   docker-latest \
+    6                   docker-latest-logrotate \
+    7                   docker-logrotate \
+    8                   docker-selinux \
+    9                   docker-engine-selinux \
+   10                   docker-engine 
